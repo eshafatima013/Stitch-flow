@@ -1,0 +1,14 @@
+{
+  "name": "stitchflow",
+  "private": true,
+  "description": "AI operating system for tailoring shops: WhatsApp orders to job cards, Naap Profiles, smart tailor assignment, deadline alerts, ComplaintRadar and verified reviews.",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "start": "npm run build && npm --prefix backend start",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "deploy": "bash scripts/deploy.sh"
+  }
+}
